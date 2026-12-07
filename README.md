@@ -1,6 +1,6 @@
 # Im Rynhardt
 
-### Computer Science Student | Software Developer | Tech Enthusiast
+### 3rd Computer Science Student
 
 I'm a Computer Science student at the University of Pretoria, passionate about SWE and AI.
 
@@ -8,9 +8,9 @@ I'm a Computer Science student at the University of Pretoria, passionate about S
 
 ### GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rynhardt406-spec&show_icons=true&theme=github_dark&hide_border=true)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rynhardt406-spec&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rynhardt406-spec&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rynhardt406-spec&theme=github_dark)
 
 ---
 
