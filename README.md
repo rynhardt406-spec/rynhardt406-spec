@@ -8,8 +8,6 @@ I'm a Computer Science student at the University of Pretoria, passionate about S
 
 ### GitHub Statistics
 
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rynhardt406-spec&theme=github_dark)
-
 ![Streak](https://streak-stats.demolab.com?user=rynhardt406-spec&theme=github-dark-blue&hide_border=true)
 
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rynhardt406-spec&theme=github_dark)
