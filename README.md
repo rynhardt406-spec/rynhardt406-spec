@@ -1,4 +1,3 @@
-# Im Rynhardt
 
 ### 3rd Computer Science Student
 
